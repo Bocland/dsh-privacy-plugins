@@ -1,0 +1,5 @@
+- insert:
+    - id: privacy-vault
+      name: '@local/privacy-vault'
+      config:
+        unlockMinutes: 15

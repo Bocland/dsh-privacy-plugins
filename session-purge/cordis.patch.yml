@@ -1,0 +1,3 @@
+- insert:
+    - id: session-purge
+      name: '@local/session-purge'

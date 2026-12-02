@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Privacy vault",
+    "description": "Password-protects a workspace: its conversations are replaced by a lock screen until the password is entered, and the password is verified on the Host rather than in page storage.",
+    "detail": "docs/DETAIL.md"
+  }
+}

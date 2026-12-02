@@ -1,0 +1,18 @@
+# runtime / local install leftovers
+node_modules/
+pnpm-lock.yaml
+*.log
+
+# local plugin-manager output
+.plugin-manager/
+
+# personal state a bundle never contains
+plugin-data/
+*.backup-*.json
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

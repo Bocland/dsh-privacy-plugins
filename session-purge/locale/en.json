@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Conversation purge",
+    "description": "Adds “Delete conversation and wipe its data” to the conversation menu: it archives the session out of the sidebar, then shreds its log, projection cache, temporary tool output, and the attachments no other conversation still references.",
+    "detail": "docs/DETAIL.md"
+  }
+}

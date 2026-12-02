@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "隐私工作区",
+    "description": "给某个工作区加密码：其中的对话在输入密码前会被锁屏挡住，密码由本地 Harness 校验，不保存在网页存储里。",
+    "detail": "docs/DETAIL.md"
+  }
+}

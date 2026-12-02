@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Privacy vault">
+  <defs>
+    <linearGradient id="pvBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20415f"/>
+      <stop offset="1" stop-color="#101f2e"/>
+    </linearGradient>
+    <linearGradient id="pvShackle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd3ff"/>
+      <stop offset="1" stop-color="#5b9bd6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#pvBody)"/>
+  <path d="M22 30v-6.5C22 17.9 26.5 14 32 14s10 3.9 10 9.5V30" fill="none"
+        stroke="url(#pvShackle)" stroke-width="4.2" stroke-linecap="round"/>
+  <rect x="17" y="29" width="30" height="22" rx="6" fill="#e8f1fb"/>
+  <circle cx="32" cy="38.5" r="3.4" fill="#20415f"/>
+  <path d="M32 41v5" stroke="#20415f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 21.5l4.5 4.5-4.5 4.5" fill="none" stroke="#7fdcb0" stroke-width="2.6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
